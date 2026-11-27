@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sire1012ss — Twitch</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at 30% 20%, #2b1a4d 0%, #0e0b16 60%);
+    color:#efeff1; min-height:100vh;
+    display:flex; align-items:center; justify-content:center; padding:40px 20px;
+  }
+  .card {
+    max-width:640px; width:100%; text-align:center;
+    background:rgba(145,70,255,0.06);
+    border:1px solid rgba(145,70,255,0.35);
+    border-radius:24px; padding:48px 32px;
+    box-shadow:0 0 60px rgba(145,70,255,0.25);
+  }
+  .avatar {
+    width:110px; height:110px; border-radius:50%;
+    margin:0 auto 20px; display:flex; align-items:center; justify-content:center;
+    font-size:44px; font-weight:800; color:#fff;
+    background:linear-gradient(135deg,#9146ff,#6441a5);
+    box-shadow:0 0 30px rgba(145,70,255,0.6);
+  }
+  h1 {
+    font-size:2.4em; letter-spacing:2px;
+    background:linear-gradient(90deg,#9146ff,#00e5ff);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    margin-bottom:8px;
+  }
+  .tagline { color:#bf94ff; font-size:1.05em; margin-bottom:24px; }
+  .tags { margin-bottom:32px; }
+  .tag {
+    display:inline-block; margin:4px; padding:6px 14px;
+    border:1px solid rgba(145,70,255,0.5); border-radius:999px;
+    font-size:0.85em; color:#d8c7ff;
+  }
+  .btn {
+    display:block; max-width:360px; margin:12px auto; padding:14px 20px;
+    border-radius:12px; text-decoration:none; font-weight:700; font-size:1.05em;
+    transition:transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform:translateY(-2px); }
+  .btn-twitch {
+    background:#9146ff; color:#fff;
+    box-shadow:0 4px 20px rgba(145,70,255,0.45);
+  }
+  .btn-donate {
+    background:transparent; color:#00e5a0;
+    border:2px solid #00e5a0;
+    box-shadow:0 0 16px rgba(0,229,160,0.25);
+  }
+  .live {
+    display:inline-flex; align-items:center; gap:8px;
+    margin-bottom:28px; padding:6px 16px;
+    border:1px solid rgba(255,66,66,0.5); border-radius:999px;
+    color:#ff6b6b; font-size:0.9em;
+  }
+  .dot {
+    width:9px; height:9px; border-radius:50%; background:#ff4242;
+    animation:pulse 1.5s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+  .footer { margin-top:28px; color:#8a8a95; font-size:0.85em; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">S1</div>
+    <h1>Sire1012ss</h1>
+    <p class="tagline">Стримы по Roblox &bull; заходи на огонёк 🔥</p>
+    <div class="live"><span class="dot"></span> скоро стрим</div>
+    <div class="tags">
+      <span class="tag">Roblox</span>
+      <span class="tag">Fisch</span>
+      <span class="tag">Весёлый чат</span>
+    </div>
+    <a class="btn btn-twitch" href="https://twitch.tv/Sire1012ss" target="_blank">▶ Смотреть на Twitch</a>
+    <a class="btn btn-donate" href="https://www.donationalerts.com/r/ТВОЙ_ЛИНК_ДА" target="_blank">💚 Поддержать донатом</a>
+    <p class="footer">Сделано с ❤ для канала Sire1012ss</p>
+  </div>
+</body>
+</html>
